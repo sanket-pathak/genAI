@@ -1,0 +1,7 @@
+README.md
+setup.py
+genAI.egg-info/PKG-INFO
+genAI.egg-info/SOURCES.txt
+genAI.egg-info/dependency_links.txt
+genAI.egg-info/requires.txt
+genAI.egg-info/top_level.txt
